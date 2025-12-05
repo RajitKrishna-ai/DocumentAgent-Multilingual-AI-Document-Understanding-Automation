@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+docagent310/
+
+# Data
+data/uploads/
+data/outputs/
+
+# Models (because its too large)
+models/llama-7b.gguf
+models/ner-model/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db

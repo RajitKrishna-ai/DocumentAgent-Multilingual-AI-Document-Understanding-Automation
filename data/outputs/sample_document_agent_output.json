@@ -1,0 +1,41 @@
+{
+  "document": {
+    "path": "data\\tmp\\sample.pdf",
+    "num_chunks": 1
+  },
+  "entities": {},
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "text_sample": "Sample Payslip - For Testing Employee Name: John Doe Employee ID: EMP12345 Designation: Data Scientist Pay Period: 01-Nov-2025 to 30-Nov-2025 Component Amount (AED) Basic Salary 9,000 HRA 3,000 Transport Allowance 800 Other Allowances 1,200 Gross Salary 14,000 Deductions Amount (AED) Provident Fund ",
+      "full_text": "Sample Payslip - For Testing Employee Name: John Doe Employee ID: EMP12345 Designation: Data Scientist Pay Period: 01-Nov-2025 to 30-Nov-2025 Component Amount (AED) Basic Salary 9,000 HRA 3,000 Transport Allowance 800 Other Allowances 1,200 Gross Salary 14,000 Deductions Amount (AED) Provident Fund 500 Professional Tax 100 Total Deductions 600 Net Pay: AED 13,400"
+    }
+  ],
+  "vector_store": {
+    "status": "ok",
+    "n_vectors": 7,
+    "sample_search": [
+      {
+        "metadata": {
+          "chunk_id": 0,
+          "text": "Sample Payslip - For Testing Employee Name: John Doe Employee ID: EMP12345 Designation: Data Scientist Pay Period: 01-Nov-2025 to 30-Nov-2025 Component Amount (AED) Basic Salary 9,000 HRA 3,000 Transport Allowance 800 Other Allowances 1,200 Gross Salary 14,000 Deductions Amount (AED) Provident Fund 500 Professional Tax 100 Total Deductions 600 Net Pay: AED 13,400"
+        },
+        "score": 0.0
+      },
+      {
+        "metadata": {
+          "chunk_id": 0,
+          "text": "Sample Payslip - For Testing Employee Name: John Doe Employee ID: EMP12345 Designation: Data Scientist Pay Period: 01-Nov-2025 to 30-Nov-2025 Component Amount (AED) Basic Salary 9,000 HRA 3,000 Transport Allowance 800 Other Allowances 1,200 Gross Salary 14,000 Deductions Amount (AED) Provident Fund 500 Professional Tax 100 Total Deductions 600 Net Pay: AED 13,400"
+        },
+        "score": 0.0
+      },
+      {
+        "metadata": {
+          "chunk_id": 0,
+          "text": "Sample Payslip - For Testing Employee Name: John Doe Employee ID: EMP12345 Designation: Data Scientist Pay Period: 01-Nov-2025 to 30-Nov-2025 Component Amount (AED) Basic Salary 9,000 HRA 3,000 Transport Allowance 800 Other Allowances 1,200 Gross Salary 14,000 Deductions Amount (AED) Provident Fund 500 Professional Tax 100 Total Deductions 600 Net Pay: AED 13,400"
+        },
+        "score": 0.0
+      }
+    ]
+  }
+}
